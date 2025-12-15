@@ -1,0 +1,17 @@
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\SampleApp.exe
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\SampleApp.deps.json
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\SampleApp.runtimeconfig.json
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\SampleApp.dll
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\SampleApp.pdb
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.csproj.AssemblyReference.cache
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.AssemblyInfoInputs.cache
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.AssemblyInfo.cs
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.csproj.CoreCompileInputs.cache
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.csproj.Up2Date
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.dll
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\refint\SampleApp.dll
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.pdb
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\SampleApp.genruntimeconfig.cache
+C:\Users\Kasunjith\OneDrive\Desktop\Interview\SampleApp\obj\Debug\net8.0\ref\SampleApp.dll
